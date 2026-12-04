@@ -26,9 +26,6 @@ What cannot be proven is withheld and shown as withheld, with the reason.
 
 ---
 
-> Case study: [febin-renu.vercel.app/work/parallax](https://febin-renu.vercel.app/work/parallax)  
-> Part of the portfolio of [Febin K Renu](https://febin-renu.vercel.app).
-
 ## Contents
 
 - [The system at a glance](#the-system-at-a-glance)
